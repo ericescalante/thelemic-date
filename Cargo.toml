@@ -1,0 +1,17 @@
+[package]
+name = "thelemic-date"
+version = "0.1.0"
+edition = "2021"
+description = "A CLI tool that displays the current Thelemic date using astrological symbols"
+license = "MIT"
+
+[dependencies]
+chrono = { version = "0.4", features = ["clock"] }
+
+[[bin]]
+name = "thelemic-date"
+path = "src/main.rs"
+
+[profile.release]
+lto = true
+strip = true
