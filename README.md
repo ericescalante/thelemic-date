@@ -123,4 +123,14 @@ Five output styles are provided in `src/thelemic.rs`:
 - "The Book of the Law" (Liber AL vel Legis), I:37, 41.
 - Crowley, Aleister. *The Book of Thoth*, p. 597.
 
+
+## Stack
+
+Little Rust project generated via this AI stack:
+
+Engine: inoai/splash
+Model: mlx-community/Qwen4-35B-A3B-4bit
+Opencode 
+Opencode plugin for Visual Studio Code
+ 
 Love is the law, love under will.
