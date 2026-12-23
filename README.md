@@ -128,7 +128,7 @@ Five output styles are provided in `src/thelemic.rs`:
 
 Little Rust project generated via this AI stack:
 
-- Engine: inoai/splash
+- Engine: incoai/splash
 - Model: mlx-community/Qwen4-35B-A3B-4bit
 - Opencode 
 - Opencode plugin for Visual Studio Code
